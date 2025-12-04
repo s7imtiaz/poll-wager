@@ -1,0 +1,113 @@
+.create-poll-page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.create-poll-form {
+  background-color: var(--bg-card);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  margin-top: 2rem;
+}
+
+.form-group {
+  margin-bottom: 2rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--text-muted);
+}
+
+.main-input,
+.option-input-row input,
+.duration-select {
+  width: 100%;
+  background-color: var(--bg-app);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.875rem 1rem;
+  color: var(--text-main);
+  font-size: 1rem;
+  transition: var(--transition-fast);
+}
+
+.main-input:focus,
+.option-input-row input:focus,
+.duration-select:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.option-input-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.remove-option-btn {
+  color: var(--danger);
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.remove-option-btn:hover {
+  background-color: rgba(239, 68, 68, 0.2);
+}
+
+.add-option-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  background-color: rgba(124, 58, 237, 0.1);
+  width: fit-content;
+}
+
+.add-option-btn:hover {
+  background-color: rgba(124, 58, 237, 0.2);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.cancel-btn {
+  padding: 0.75rem 1.5rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.cancel-btn:hover {
+  color: var(--text-main);
+}
+
+.submit-btn {
+  background-color: var(--primary);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: var(--transition-fast);
+}
+
+.submit-btn:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+}
